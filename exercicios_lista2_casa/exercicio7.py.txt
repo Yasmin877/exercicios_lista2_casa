@@ -1,0 +1,10 @@
+mapa_cursos ={
+"Engenharia de sortwa
+"Ciencias"
+"Design"
+"administração"
+}
+codigo = (input("digite o codigo de acsse do curso:"))
+
+nome_curso = mapa_cursos.get(codigo,"codigo de curso nao encontrado")
+  print("curso correspondente:")

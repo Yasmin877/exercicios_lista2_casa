@@ -1,0 +1,17 @@
+import math
+
+try:
+  nota = float(input("digite a media da nota:"))
+    #truncar se <= 0.5
+    parte_inteira = int(nota)
+    parte_decimal = nota - parte_inteira
+
+    if parte_decimal > 0.5:
+       nota_final = parte_inteira + 1
+      else:
+       nota_final = parte_inteira
+
+     print("nota original:{nota:.2f},nota final arredondada:{nota_final}:")
+
+      except ValueError:
+       print("entrada inválidal.Digite um numero válido")

@@ -1,0 +1,13 @@
+a = float(input("digite o primeiro numero:"))
+b = float(input("digite o segundo numero:"))
+c = float(input("digite o terceiro numero:"))
+
+   if(a = maior and a = menor):
+      meio = a
+    elif(b = maior and b = menor):
+      meio = b
+    else:
+       meio = c
+      print("maior numero:",maior)
+      print("numerodo meio:",meio)
+      print("menor numero:",menor)
